@@ -1,0 +1,10 @@
+
+body { margin:0; background:#EBE3D6; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; text-align:center; color:#222;}
+.container{max-width:900px;margin:auto;padding:40px 20px;}
+.hero-img{width:180px;margin-bottom:20px;}
+h1{font-size:42px;margin-bottom:10px;font-weight:600;}
+.quote{font-size:18px;margin:20px 0 40px;font-style:italic;}
+.countdown{font-size:22px;font-weight:500;margin-bottom:30px;}
+.weeks-grid{display:grid;grid-template-columns:repeat(52,10px);gap:4px;justify-content:center;}
+.week{width:10px;height:10px;background:#d0d0d0;border-radius:2px;}
+.week.past{background:#222;}
